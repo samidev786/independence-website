@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sami Shaikh</title>
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+<style>
+  @media(max-width:1100px){
+    #carouselExampleIndicators{
+      height: fit-content !important;
+    }
+    
+  }
+  @media(max-width:885px){
+    .map-image{
+      height: fit-content !important;
+    }
+  }
+</style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand logo" href="#">Pakistan</a>
+    
+    <!-- Toggle Button -->
+    <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Menu -->
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+         <li class="nav-item"><a class="nav-link" href="./index2.html">National Songs</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#story">Story</a></li>
+        <li class="nav-item"><a class="nav-link" href="#moments">Moments</a></li>
+        <li class="nav-item"><a class="nav-link" href="#map">Map</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+
+      <!-- Search Box -->
+      <div class="nav-actions ms-lg-3 mt-3 mt-lg-0">
+        <div class="search-box">
+          <input type="text" placeholder="Search...">
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
+<!-- Hero Section -->
+<section class="hero-section">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <h1 style="margin-left: 0 !important;">Celebrating</h1>
+      <h2 id="target-typer">Pakistan's 79<sup>th</sup> Independence Day!</h2>
+      
+      
+      
+      <div class="hero-stats">
+        <div  class="stat-box">
+          <h3>79</h3>
+          <p>Years of Independence</p>
+        </div>
+        <div class="stat-box">
+          <h3>1947</h3>
+          <p>Year of Freedom</p>
+        </div>
+        <div class="stat-box">
+          <h3>14 Aug</h3>
+          <p>Independence Day</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- carousel  -->
+ <div id="carouselExampleIndicators" class="carousel slide container mt-5 " style="height: 80vh;">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+
+  <div class="carousel-inner" style="height: 100% !important;">
+     <div class="carousel-item active"style="height: 100% !important;">
+      <img style="border-radius: 2rem;" src="https://images.unsplash.com/photo-1470756544705-1848092fbe5f?q=80&w=1978&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item"style="height: 100% !important;">
+      <img style="border-radius: 2rem;" src="https://media.istockphoto.com/id/835563240/photo/view-across-fountains-in-courtyard-toward-domes-of-badshahi-mosque-in-lahore-pakistan.jpg?s=1024x1024&w=is&k=20&c=clyLNQbmbzVr5KDD5ClZvRWMkTzE54tjBHwL-SSH_D0=" class="d-block w-100" alt="...">
+    </div>
+    
+    <div class="carousel-item"style="height: 100% !important;">
+      <img style="border-radius: 2rem;" src="https://images.unsplash.com/photo-1514558427911-8e293bebf18c?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="d-block w-100" alt="...">
+    </div>
+    
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+</div>
+<section style="margin-bottom: 3rem; margin-top: 4rem;">
+    <div class="anthem-container" style="width: 90%;display: block;margin: auto;">
+ <!-- Details Right -->
+        <div class="anthem-details">
+            <h2 style="text-align: center;font-size: 3rem;">Pakistan National Anthem</h2>
+           
+            <div class="anthem-video" style="margin: 2rem auto; width: 100% !important;display: block;" >
+            <!-- Paste your video embed link below -->
+            <video autoplay required loop style="object-fit: cover;height: auto;width: 100% !important;" poster="https://cdn.pixabay.com/photo/2016/10/04/19/11/pakistan-1715201_640.jpg" controls src="./assets/videos/Pakistan National Anthem & Flag.mp4" allowfullscreen></iframe>
+        </div>
+        </div>
+        
+
+        <!-- Video Left -->
+       
+
+       
+    </div>
+</section>
+<section class="about-section" id="about">
+    <div class="about-container">
+        <!-- Right: Text -->
+        <div class="about-text">
+            <h2>About Pakistan</h2>
+            <p>
+                Pakistan, officially the Islamic Republic of Pakistan, is a culturally rich and diverse country located in South Asia. 
+                Known for its breathtaking landscapes, ancient history, and warm hospitality, it stands as a symbol of unity, resilience, and pride. 
+                Celebrating its 79th year of independence, Pakistan continues to thrive as a vibrant nation.
+            </p>
+
+            <!-- Facts -->
+            <div class="facts">
+                <div class="fact-card">
+                    <h4>Capital</h4>
+                    <p>Islamabad</p>
+                </div>
+                <div class="fact-card">
+                    <h4>Population</h4>
+                    <p>240+ million</p>
+                </div>
+                <div class="fact-card">
+                    <h4>Official Language</h4>
+                    <p>Urdu</p>
+                </div>
+                <div class="fact-card">
+                    <h4>Currency</h4>
+                    <p>Pakistani Rupee</p>
+                </div>
+            </div>
+        </div>
+ 
+    </div>
+</section>
+<section class="map-section" id="map">
+    <div class="map-container">
+
+        <!-- Left: Map -->
+        <div class="map-image">
+            <img src="https://t4.ftcdn.net/jpg/05/84/55/45/360_F_584554537_5ZqrUKCVSTm1uOteHGxJCyEEp1qA01I0.jpg" alt="Map of Pakistan">
+        </div>
+
+        <!-- Right: Details -->
+        <div class="map-details">
+            <h2>Map of Pakistan</h2>
+            <p>
+                Pakistan is located in South Asia, bordered by India to the east, Afghanistan and Iran to the west, and China to the north. 
+                With a diverse geography ranging from the mountains of the north to the coastline of the south, it is home to a variety of cultures, climates, and landscapes.
+            </p>
+
+            <div class="map-facts">
+                <div class="map-card">
+                    <h4>Total Area</h4>
+                    <p>881,913 km²</p>
+                </div>
+                <div class="map-card">
+                    <h4>Provinces</h4>
+                    <p>Punjab, Sindh, Balochistan, Khyber Pakhtunkhwa</p>
+                </div>
+                <div class="map-card">
+                    <h4>Capital</h4>
+                    <p>Islamabad</p>
+                </div>
+                <div class="map-card">
+                    <h4>Coastline</h4>
+                    <p>1,046 km along the Arabian Sea</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+<section class="leader-section">
+    <div class="leader-title">
+        <h2>National Leaders of Pakistan</h2>
+        <p>Honoring the visionaries who shaped the nation's history</p>
+    </div>
+
+    <div class="leader-grid">
+
+        <!-- Leader 1 -->
+        <div class="leader-card">
+            <div class="leader-image" >
+                <img  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTko8p8vIWF9tn5OyJGvv3cb0r0y0jpvO7YPQ&s" alt="Quaid-e-Azam">
+            </div>
+            <div class="leader-info">
+                <h3>Muhammad Ali Jinnah</h3>
+                <h4>Founder of Pakistan</h4>
+                <p>Known as Quaid-e-Azam, Jinnah was the driving force behind the creation of Pakistan, advocating for the rights of Muslims in the subcontinent.</p>
+            </div>
+        </div>
+
+        <!-- Leader 2 -->
+        <div class="leader-card">
+            <div class="leader-image">
+                <img src="https://hibamagazine.com/wp-content/uploads/2021/08/xAllama-IQbal.jpg.pagespeed.ic_.b8dPVtGwrb.jpg" alt="Allama Iqbal">
+            </div>
+            <div class="leader-info">
+                <h3>Allama Iqbal</h3>
+                <h4>Philosopher & Poet</h4>
+                <p>Allama Iqbal inspired the vision of a separate homeland for Muslims of South Asia through his poetry and political thought.</p>
+            </div>
+        </div>
+
+        <!-- Leader 3 -->
+        <div class="leader-card">
+            <div class="leader-image">
+                <img src="https://i.brecorder.com/primary/2022/10/634bdcdb97c77.jpg" alt="Liaquat Ali Khan">
+            </div>
+            <div class="leader-info">
+                <h3>Liaquat Ali Khan</h3>
+                <h4>First Prime Minister</h4>
+                <p>Liaquat Ali Khan played a crucial role in the early years of Pakistan’s governance, establishing foundations for the new nation.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+<section class="timeline-section" id="story">
+    <div class="timeline-title">
+        <h2>Pakistan Creation Story</h2>
+    </div>
+
+    <div class="timeline">
+
+        <div class="timeline-item left">
+            <div class="timeline-content">
+                <h3>1906 - Formation of All-India Muslim League</h3>
+                <p>The Muslim League was established to represent the political interests of Muslims in British India.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item right">
+            <div class="timeline-content">
+                <h3>1930 - Allama Iqbal's Vision</h3>
+                <p>Allama Iqbal presented the idea of a separate homeland for Muslims in his Allahabad Address.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item left">
+            <div class="timeline-content">
+                <h3>1940 - Lahore Resolution</h3>
+                <p>The Lahore Resolution was passed, calling for independent states for Muslims in the north-west and east.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item right">
+            <div class="timeline-content">
+                <h3>1947 - Independence</h3>
+                <p>Pakistan emerged as an independent nation on 14th August 1947, led by Quaid-e-Azam Muhammad Ali Jinnah.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+<section class="provinces-section">
+  <h2>Provinces of Pakistan</h2>
+  <div class="provinces-grid">
+
+    <div class="province-card">
+      <div class="province-img" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Royal_mosque_Lahore.jpg/330px-Royal_mosque_Lahore.jpg');"></div>
+      <div class="province-info">
+        <h3>Punjab</h3>
+        <p>Known for its fertile lands, rich culture, and historical landmarks.</p>
+      </div>
+    </div>
+
+    <div class="province-card">
+      <div class="province-img" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Jinnah_Mausoleum.JPG/330px-Jinnah_Mausoleum.JPG');"></div>
+      <div class="province-info">
+        <h3>Sindh</h3>
+        <p>Famous for Mohenjo-Daro, Sufi culture, and beautiful coastlines.</p>
+      </div>
+    </div>
+
+    <div class="province-card">
+      <div class="province-img" style="background-image: url('https://pbs.twimg.com/media/D88RhzLW4AABPDH.jpg');"></div>
+      <div class="province-info">
+        <h3>Balochistan</h3>
+        <p>Largest province with stunning mountains and unique culture.</p>
+      </div>
+    </div>
+
+    <div class="province-card">
+      <div class="province-img" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9Hkl9OeC-k_iu7hUfIY1vzNkLr2fi8ctTc4X_SNdVfxa3-1PQJpfEW8WTF_hZpoErpkQ&usqp=CAU');"></div>
+      <div class="province-info">
+        <h3>Khyber Pakhtunkhwa</h3>
+        <p>Known for its scenic valleys, mountains, and rich traditions.</p>
+      </div>
+    </div>
+
+    <div class="province-card">
+      <div class="province-img" style="background-image: url('https://media.istockphoto.com/id/1419945677/photo/karakoram-highway-and-indus-river-in-the-karakoram-mountains-range.jpg?s=612x612&w=0&k=20&c=XgbpCcBvFn-eckyuCo3JTbcI0pfvPZcFtj6azcQSbrA=');"></div>
+      <div class="province-info">
+        <h3>Gilgit-Baltistan</h3>
+        <p>Home to some of the world’s highest peaks and beautiful landscapes.</p>
+      </div>
+    </div>
+
+    <div class="province-card">
+      <div class="province-img" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/7/70/Neeulm_Valley_AJK_%28Arang_Kel%29.jpg');"></div>
+      <div class="province-info">
+        <h3>Azad Jammu & Kashmir</h3>
+        <p>Paradise-like valleys and a symbol of Pakistan’s natural beauty.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- ===== Major Cities Section ===== -->
+<section class="major-cities">
+  <div class="cities-container">
+    <h2>Major Cities of Pakistan</h2>
+
+    <!-- City 1 -->
+    <div class="city" style="text-align: left;">
+      <img src="https://t3.ftcdn.net/jpg/00/34/31/10/360_F_34311049_PYALyqeB2gljED159iSmCovbESogsPE7.jpg" alt="Lahore">
+      <div class="city-details">
+        <h3>Lahore</h3>
+        <p>
+          Lahore, the cultural capital of Pakistan, is famous for its rich history, Mughal architecture, vibrant food culture, and historical landmarks like the Badshahi Mosque and Lahore Fort. Known as the "Heart of Pakistan", it is a hub for art, literature, and heritage.
+        </p>
+      </div>
+    </div>
+  
+       <!-- City 2 -->
+    <div class="city">
+      <img src="https://media.istockphoto.com/id/1340222197/photo/bahria-twin-tower.jpg?s=612x612&w=0&k=20&c=zfGhAYM-AQz3acME7r6Y_5DFbNzMFoeQdqUqapkJMhE=" alt="Karachi">
+      <div class="city-details">
+        <h3>Karachi</h3>
+        <p>
+          Karachi, the largest city and economic powerhouse of Pakistan, is known for its seaports, bustling markets, and cultural diversity. It serves as the financial hub of the country and offers a blend of modern skyscrapers and historical architecture.
+        </p>
+      </div>
+    </div>
+
+    <!-- City 3 -->
+    <div class="city" style="text-align: left;">
+      <img src="https://plus.unsplash.com/premium_photo-1697729758639-d692c36557b2?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8aXNsYW1hYmFkfGVufDB8fDB8fHww" alt="Islamabad">
+      <div class="city-details">
+        <h3>Islamabad</h3>
+        <p>
+          Islamabad, the capital city, is renowned for its scenic beauty, wide avenues, and well-planned layout. Surrounded by the Margalla Hills, it is home to the iconic Faisal Mosque and numerous parks, making it one of the greenest capitals in the world.
+        </p>
+      </div>
+    </div>
+
+    <!-- City 4 -->
+    <div class="city">
+      <img src="https://www.nation.com.pk/print_images/large/2017-11-03/faisalabad-architectural-heritage-in-a-shambles-1509729509-6563.jpg" alt="Faisalabad">
+      <div class="city-details">
+        <h3>Faisalabad</h3>
+        <p>
+          Faisalabad, also known as the "Manchester of Pakistan", is the country’s leading industrial and textile center. It has a unique eight-bazaar system radiating from the Clock Tower and is a major contributor to Pakistan's economy.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- ===== National Things Section ===== -->
+<section class="national-things">
+  <div class="nt-container">
+    <h2>National Symbols of Pakistan</h2>
+    <p class="nt-intro">
+      Pakistan’s national symbols reflect the country’s heritage, culture, and identity. Each symbol holds historical and emotional significance for the people.
+    </p>
+
+    <div class="nt-grid">
+      
+      <!-- Symbol 1 -->
+      <div class="nt-item">
+        <div class="nt-img" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/3/32/Flag_of_Pakistan.svg');"></div>
+        <h3>National Flag</h3>
+        <p>Green and white flag symbolizing peace and prosperity, with a crescent and star representing progress and light.</p>
+      </div>
+
+      <!-- Symbol 2 -->
+      <div class="nt-item">
+        <div class="nt-img" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhfIyTVoiIndkHI8zJEh19XkTL1HdZw2rytw&s');"></div>
+        <h3>National Emblem</h3>
+        <p>The emblem displays the crescent and star, crops, and national motto, symbolizing unity, faith, and discipline.</p>
+      </div>
+
+      <!-- Symbol 3 -->
+      <div class="nt-item">
+        <div class="nt-img" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlhMwIcTsHVeK-9guZHoJAqPCxu8CbhMHjoA&s');"></div>
+        <h3>National Animal</h3>
+        <p>The Markhor, a majestic wild goat, represents strength and resilience in Pakistan’s mountainous regions.</p>
+      </div>
+
+      <!-- Symbol 4 -->
+      <div class="nt-item">
+        <div class="nt-img" style="background-image: url('https://portal.farmghar.com/storage/images/fgc_fg_63c90ee8dc7df-2023-01-19_09-35-363259.jpg');"></div>
+        <h3>National Bird</h3>
+        <p>The Chukar Partridge, admired for its beauty, is a symbol of grace and natural beauty in Pakistan.</p>
+      </div>
+
+      <!-- Symbol 5 -->
+      <div class="nt-item">
+        <div class="nt-img" style="background-image: url('https://a-z-animals.com/media/2023/02/iStock-1293887522-1024x683.jpg');"></div>
+        <h3>National Flower</h3>
+        <p>The Jasmine flower represents purity, simplicity, and natural beauty in Pakistani culture.</p>
+      </div>
+
+      <!-- Symbol 6 -->
+      <div class="nt-item">
+        <div class="nt-img" style="background-image: url('https://www.thenews.com.pk/assets/uploads/tns/2021-08-29/884032_9797657_tns-18_tns.jpg');"></div>
+        <h3>National Dress</h3>
+        <p>Shalwar Kameez, worn by both men and women, reflects Pakistan’s cultural heritage and traditional values.</p>
+      </div>
+
+    </div>
+  </div>
+  
+</section>
+<section class="destinations-section">
+  <div class="section-header">
+    <h2>Famous Destinations in Pakistan</h2>
+    <p>Explore Pakistan’s most iconic and breathtaking destinations that showcase the beauty and diversity of our nation.</p>
+  </div>
+
+  <div class="destinations">
+    <div class="destination">
+      <div class="destination-img" style="background-image: url('https://cdn.britannica.com/14/75514-120-05A119F2/K2-district-Karakoram-Range-portion-Gilgit-Baltistan-region.jpg');"></div>
+      <div class="destination-info">
+        <h3>Karakoram Range</h3>
+        <p>The Karakoram Range is one of the most spectacular mountain ranges in the world, stretching across Pakistan, India, and China. Known for its rugged beauty and towering peaks, it is home to K2, the second-highest mountain on Earth. The range is famous for its challenging climbing routes, massive glaciers, and breathtaking landscapes. Its remote location and harsh conditions make it a paradise for adventurers, photographers, and nature lovers seeking untouched beauty.</p>
+      </div>
+    </div>
+
+    <div class="destination reverse">
+      <div class="destination-img" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReJhfXtJzLfOl0XS6lyXS6liZAaAxTfd5ThQ&s');"></div>
+      <div class="destination-info">
+        <h3>Badshahi Mosque</h3>
+        <p>Located in Lahore, the Badshahi Mosque is one of Pakistan’s most iconic landmarks and a masterpiece of Mughal architecture. Built in 1673 by Emperor Aurangzeb, the mosque is renowned for its grand scale, intricate red sandstone design, and beautiful white marble inlay. It can accommodate over 55,000 worshippers, making it one of the largest mosques in the world. Its vast courtyard, majestic domes, and tall minarets reflect the glory of the Mughal era and remain a major attraction for visitors.</p>
+      </div>
+    </div>
+
+    <div class="destination">
+      <div class="destination-img" style="background-image: url('https://t4.ftcdn.net/jpg/06/77/84/85/360_F_677848589_LhDYALP0r9jNy11etwfUuCLx96RYOorJ.jpg');"></div>
+      <div class="destination-info">
+        <h3>Fairy Meadows</h3>
+        <p>Fairy Meadows, located in Gilgit-Baltistan, is often called one of the most beautiful places on Earth. Surrounded by lush green fields and dense pine forests, it offers a stunning view of Nanga Parbat, the ninth-highest mountain in the world. This serene and picturesque location is a popular camping and trekking spot for nature enthusiasts. Its peaceful environment, combined with breathtaking scenery, makes it a dream destination for those seeking adventure and tranquility in the lap of nature.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="chief-justices">
+  <div class="section-title">
+    <h2>Honourable Chief Justices of Pakistan</h2>
+
+  </div>
+
+  <div class="justice-container">
+    <div class="justice-profile">
+      <div class="justice-img">
+        <img src="https://static.theprint.in/wp-content/uploads/2023/04/New-feature-image-10.png" alt="Iftikhar Muhammad Chaudhry">
+      </div>
+      <div class="justice-info">
+        <h3>Justice Umar Ata Bandial</h3>
+        <span>Tenure: 2020 - 2023</span>
+        <p>Known for his bold stance against unconstitutional actions and defending judicial independence.</p>
+      </div>
+    </div>
+
+    <div class="justice-profile">
+      <div class="justice-img">
+        <img src="https://i.dawn.com/primary/2024/01/11182547837e671.png" alt="Gulzar Ahmed">
+      </div>
+      <div class="justice-info">
+        <h3>Justice Aijaz Ul Ehsan</h3>
+        <span>Tenure: 2019 - 2022</span>
+        <p>Respected for impartial judgments and upholding the rule of law without political influence.</p>
+      </div>
+    </div>
+
+    <div class="justice-profile">
+      <div class="justice-img">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREnYHVRjQacqudpY3cm7SothBOQsdop9JS_w&s" alt="Saqib Nisar">
+      </div>
+      <div class="justice-info">
+        <h3>Justice Saqib Nisar</h3>
+        <span>Tenure: 2016 - 2019</span>
+        <p>Praised for public interest cases and reforms in health, education, and water management.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="powerful-pm-section">
+    <h2 class="section-title">Powerful Prime Ministers of Pakistan</h2>
+    <div class="pm-grid">
+        <div class="pm-card">
+            <div class="pm-img">
+                <img src="https://static.independent.co.uk/2021/09/25/01/UN_General_Assembly_Pakistan_33771.jpg?width=1200" alt="Imran Khan">
+            </div>
+            <div class="pm-info">
+                <h3>Imran Khan</h3>
+                <p><strong>Tenure:</strong> 2018 - 2022</p>
+                <p><strong>Achievements:</strong> Anti-corruption drive, welfare projects, foreign policy initiatives.</p>
+            </div>
+        </div>
+        <div class="pm-card">
+            <div class="pm-img">
+                <img src="https://hibamagazine.com/wp-content/uploads/2021/08/731022_7032757_Tributes-paid-to-Liaquat-Ali-Khan_akhbar.jpg" alt="Liaquat Ali Khan">
+            </div>
+            <div class="pm-info">
+                <h3>Liaquat Ali Khan</h3>
+                <p><strong>Tenure:</strong> 1947 - 1951</p>
+                <p><strong>Achievements:</strong> First PM, Constitution-making, foreign policy foundation.</p>
+            </div>
+        </div>
+        <div class="pm-card">
+            <div class="pm-img">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy306J_O9ev_qXbDMhjQsk2zLZqTV83DyPQA&s" alt="Zulfiqar Ali Bhutto">
+            </div>
+            <div class="pm-info">
+                <h3>Zulfiqar Ali Bhutto</h3>
+                <p><strong>Tenure:</strong> 1973 - 1977</p>
+                <p><strong>Achievements:</strong> Nuclear program, constitution of 1973, industrial reforms.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="single-video-section" id="moments">
+  <div class="sv-container">
+    <h2>Pakistan's Historical Moments</h2>
+     <h3>Radio Pakistan Announcement</h3>
+    <video controls style="height: 25rem; object-fit: cover;" poster="https://i.ytimg.com/vi/g4T0z-bpO3c/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCZUM_1rEWEBnN5aQ-yFYbjNty1TQ">
+      <source src="./assets/videos/13 August 1947 all India radio announcement radio Pakistan.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+      <h3>PM Election in Assembly</h3>
+    <video controls style="height: 25rem; object-fit: cover;" poster="https://media.gettyimages.com/id/623815560/photo/islamabad-pakistan-president-of-turkey-recep-tayyip-erdogan-addresses-to-the-mps-and-senators.jpg?s=612x612&w=gi&k=20&c=omOY5kWWB1aYzWa7UBL9uNHuyKz6n4VLQlmRBbsJqxg=">
+      <source src="./assets/videos/Moment Imran Khan elected Prime Minister of Pakistan.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <h3>Independence Day Parade</h3>
+    <video style="height: 25rem; object-fit: cover;" controls poster="https://i.tribune.com.pk/media/images/1071115-PARADEMAIN-1458721839/1071115-PARADEMAIN-1458721839.jpg">
+      <source src="./assets/videos/Imran khan entry in Parade ground _ Crowd welcome _ PAKISTAN DAY 23 March 2022.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+</section>
+<section class="education-section">
+<div class="main-edu">
+      <div class="education-header">
+    <h2>Education in Pakistan</h2>
+    <p>Education is the backbone of a nation's progress. Pakistan’s education system is evolving to provide quality learning opportunities for all.</p>
+  </div>
+
+  <div class="education-grid">
+    <div class="edu-card">
+      <div class="edu-icon">🎓</div>
+      <h3>Primary Education</h3>
+      <p>Focus on basic literacy, numeracy, and moral development for children aged 5–10 years.</p>
+    </div>
+
+    <div class="edu-card">
+      <div class="edu-icon">🏫</div>
+      <h3>Secondary Education</h3>
+      <p>Building knowledge in sciences, arts, and humanities to prepare students for higher studies.</p>
+    </div>
+
+    <div class="edu-card">
+      <div class="edu-icon">🏛</div>
+      <h3>Higher Education</h3>
+      <p>Universities and colleges offering advanced learning, research, and professional degrees.</p>
+    </div>
+
+    <div class="edu-card">
+      <div class="edu-icon">💻</div>
+      <h3>Technical & Vocational</h3>
+      <p>Skill-based training to prepare the youth for specific trades and industries.</p>
+    </div>
+  </div>
+
+  <div class="education-stats">
+    <div class="stat">
+      <h4>60%</h4>
+      <p>Literacy Rate</p>
+    </div>
+    <div class="stat">
+      <h4>200+</h4>
+      <p>Universities</p>
+    </div>
+    <div class="stat">
+      <h4>23M</h4>
+      <p>School Students</p>
+    </div>
+    <div class="stat">
+      <h4>45%</h4>
+      <p>Female Students</p>
+    </div>
+  </div>
+</div>
+</section>
+<section class="latest-news" style="margin-top: 1.5rem;">
+    <div class="news-header">
+        <h2>Latest News of Pakistan</h2>
+        <p>Stay updated with the most recent events and happenings across the country.</p>
+    </div>
+
+    <div class="news-grid">
+        <article class="news-card">
+            <div class="news-image">
+                <img src="https://www.shutterstock.com/image-vector/happy-79th-independence-day-pakistan-260nw-2658058733.jpg" alt="News 1">
+                <span class="news-date">Aug 12, 2025</span>
+            </div>
+            <div class="news-content">
+                <h3>Pakistan Celebrates 79th Independence Day</h3>
+                <p>Massive celebrations across the country with parades, fireworks, and special events honoring the nation's history and heroes.</p>
+                <a href="#">Read More →</a>
+            </div>
+        </article>
+
+        <article class="news-card">
+            <div class="news-image">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbbaAyhmk5Qdgq-WASIamWEe9RwradQ85ZBw&s" alt="News 2">
+                <span class="news-date">Aug 10, 2025</span>
+            </div>
+            <div class="news-content">
+                <h3>Economic Growth Sees Positive Trends</h3>
+                <p>Pakistan's economy shows signs of improvement with new trade agreements and increased exports in the textile sector.</p>
+                <a href="#">Read More →</a>
+            </div>
+        </article>
+
+        <article class="news-card">
+            <div class="news-image">
+                <img src="https://propakistani.pk/wp-content/uploads/2021/12/Pakistan-Team.jpg" alt="News 3">
+                <span class="news-date">Aug 8, 2025</span>
+            </div>
+            <div class="news-content">
+                <h3>Pakistan Cricket Team Wins Series</h3>
+                <p>Pakistan's national cricket team triumphs in an exciting match, securing victory in the international test series.</p>
+                <a href="#">Read More →</a>
+            </div>
+        </article>
+    </div>
+  </section>
+<section class="contact-section" style="margin-top: 3rem;" id="contact">
+  <div class="contact-container">
+    <!-- Left Info Side -->
+    <div class="contact-info">
+      <h2>Contact Us</h2>
+      <p>We would love to hear from you! Reach out for any queries, suggestions, or collaborations.</p>
+      <ul>
+        <li><strong>📍 Address:</strong> Islamabad, Pakistan</li>
+        <li><strong>📞 Phone:</strong> +92 300 1234567</li>
+        <li><strong>📧 Email:</strong> info@pakistan.pk</li>
+      </ul>
+    </div>
+
+    <!-- Right Form Side -->
+    <div class="contact-form">
+      <form>
+        <div class="form-group">
+          <input type="text" placeholder="Your Name" required>
+        </div>
+        <div class="form-group">
+          <input type="email" placeholder="Your Email" required>
+        </div>
+        <div class="form-group">
+          <textarea placeholder="Your Message" rows="5" required></textarea>
+        </div>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+<footer class="pk-footer" style="margin-top: 2rem;">
+  <div class="footer-content">
+    <h2>Pakistan</h2>
+    <p>Sharing the beauty, history, and culture of Pakistan with the world.</p>
+    <div class="footer-icons">
+      <a href="https://www.facebook.com/saylani.smit/"><i style="font-size: 2rem;" class="fab fa-facebook-f"></i></a>
+      <a href="https://x.com/imrankhanpti?lang=en"><i style="font-size: 2rem;" class="fab fa-twitter"></i></a>
+      <a href="https://github.com/samidev786"><i style="font-size: 2rem;" class="fab fa-github"></i></a>
+      <a href="https://www.youtube.com/@programmingwithzubairminhas"><i style="font-size: 2rem;" class="fab fa-youtube"></i></a>
+    </div>
+    <p class="footer-copy">© 2025 Pakistan Website. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Font Awesome CDN for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<script src="https://unpkg.com/typeit@8.7.1/dist/index.umd.js"></script>
+<script>
+    new TypeIt("#target-typer", {
+  speed: 75,
+  loop: true,
+}).go();
+
+</script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</body>
+</html>

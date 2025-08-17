@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sami Shaikh</title>
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+<style>
+  :root {
+  --pk-green: #006600;
+  --white: #ffffff;
+  --light-green: #e6ffe6;
+}
+
+.national-songs {
+  background: var(--light-green);
+  padding: 4rem 1rem;
+}
+
+.national-songs .section-title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: var(--pk-green);
+  font-weight: 800;
+  margin-bottom: 2.5rem;
+  position: relative;
+}
+
+.national-songs .section-title::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: var(--pk-green);
+  margin: 0.5rem auto 0;
+  border-radius: 2px;
+}
+
+.songs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+}
+
+.song-card {
+  background: var(--white);
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  padding: 1.5rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.song-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.song-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--pk-green);
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.video-wrapper {
+  position: relative;
+  padding-bottom: 56.25%; /* 16:9 aspect ratio */
+  height: 0;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.video-wrapper iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+</style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand logo" href="#">Pakistan</a>
+    
+    <!-- Toggle Button -->
+    <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Menu -->
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="#">National Songs</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#story">Story</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#moments">Moments</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#map">Map</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#contact">Contact</a></li>
+      </ul>
+
+      <!-- Search Box -->
+      <div class="nav-actions ms-lg-3 mt-3 mt-lg-0">
+        <div class="search-box">
+          <input type="text" placeholder="Search...">
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
+<section class="national-songs">
+  <div class="container">
+    <h2 class="section-title" style="display: block;width: fit-content;margin:3rem auto;">National Songs</h2>
+
+    <div class="songs-grid">
+      
+      <div class="song-card">
+        <h3 class="song-title">Dil Dil Pakistan</h3>
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube.com/embed/rabrD5z7QWw?si=vP4bVKBgVr9Ucwb1&amp;start=49" title="Tera Pakistan" frameborder="0" allowfullscreen></iframe>
+        </div>
+      </div>
+      <div class="song-card">
+        <h3 class="song-title">Sohni Dharti Allah Rakhe</h3>
+        <div class="video-wrapper">
+         <iframe width="560" height="315" src="https://www.youtube.com/embed/7FNnYReI-AQ?si=PxZcN_yqrc4iGn-r&amp;start=49" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
+      <div class="song-card">
+        <h3 class="song-title">Allah Hoo Kalam</h3>
+        <div class="video-wrapper">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/rVVncnQBWmk?si=nQ54JcsfYW669moJ&amp;start=34" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
+
+      <div class="song-card">
+        <h3 class="song-title">Tera Pakistan Hai Ye Mera Pakistan</h3>
+        <div class="video-wrapper">
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/mv0kx7LWDdc?si=TJdz7eElAkd3QZRE&amp;start=34" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
+
+      <div class="song-card">
+        <h3 class="song-title">Dil Naik Ho Niat Saaf</h3>
+        <div class="video-wrapper">
+         <iframe width="560" height="315" src="https://www.youtube.com/embed/26kRvw-5iy0?si=iTtexkOljMnKaAQ7&amp;start=34" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
+
+      <div class="song-card">
+        <h3 class="song-title">Hai Haq Hamara Azadi</h3>
+        <div class="video-wrapper">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/5fQq41TjG_Y?si=VHdLXKYsJTgwgRB2&amp;start=34" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<footer class="pk-footer" style="margin-top: 2rem;">
+  <div class="footer-content">
+    <h2>Pakistan</h2>
+    <p>Sharing the beauty, history, and culture of Pakistan with the world.</p>
+    <div class="footer-icons">
+      <a href="https://www.facebook.com/saylani.smit/"><i style="font-size: 2rem;" class="fab fa-facebook-f"></i></a>
+      <a href="https://x.com/imrankhanpti?lang=en"><i style="font-size: 2rem;" class="fab fa-twitter"></i></a>
+      <a href="https://github.com/samidev786"><i style="font-size: 2rem;" class="fab fa-github"></i></a>
+      <a href="https://www.youtube.com/@programmingwithzubairminhas"><i style="font-size: 2rem;" class="fab fa-youtube"></i></a>
+    </div>
+    <p class="footer-copy">© 2025 Pakistan Website. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Font Awesome CDN for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<script src="https://unpkg.com/typeit@8.7.1/dist/index.umd.js"></script>
+<script>
+    new TypeIt("#target-typer", {
+  speed: 75,
+  loop: true,
+}).go();
+
+</script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</body>
+</html>
